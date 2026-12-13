@@ -1,3 +1,5 @@
+<img src="https://img.shields.io/badge/VibeCoded-100%25-green" alt="AI Generated Content"/>
+
 # PurrNet Setup Wizard
 
 <img width="1059" height="714" alt="image" src="https://github.com/user-attachments/assets/dd4f44bb-24d5-43c8-8dfc-686b44595836" />
