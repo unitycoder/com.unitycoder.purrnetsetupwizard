@@ -1,13 +1,32 @@
 # PurrNet Setup Wizard
 
+<img width="1059" height="714" alt="image" src="https://github.com/user-attachments/assets/dd4f44bb-24d5-43c8-8dfc-686b44595836" />
+
 An independent Unity editor extension for planning and checking multiplayer setup. It is not an official PurrNet product.
 
 ## Installation
 
-1. Extract the ZIP. Keep the `com.unitycoder.purrnetsetupwizard` folder intact.
-2. In Unity, open **Window > Package Manager > + > Add package from disk** and select the extracted `package.json`. Alternatively, add the supplied `.tgz` using **Add package from tarball**.
-3. Open **Tools > PurrNet Setup Wizard**.
-4. Open and save the intended multiplayer scene, confirm it in the wizard, and select a game profile. Install PurrNet from the wizard if it is not already present.
+### Install from GitHub (recommended)
+
+1. Open **Window > Package Manager** in Unity.
+2. Click the **+** button (or **Install** in newer Unity versions) and select **Add package from git URL** (or **Install package from git URL**).
+3. Paste the following URL:
+
+```text
+https://github.com/unitycoder/com.unitycoder.purrnetsetupwizard.git
+```
+
+4. Click **Add** or **Install** and let Unity import the package.
+5. Open **Tools > PurrNet Setup Wizard**.
+6. Open and save the scene you want to configure, confirm it in the wizard, and select your game profile. Install PurrNet from the wizard if it is not already present.
+
+Git must be installed and available to Unity. The wizard can be installed before PurrNet.
+
+### Install manually (optional)
+
+Download and extract the package ZIP, then use **Add package from disk** in Package Manager and select the package's `package.json`. If you have a `.tgz` package, use **Add package from tarball** instead.
+
+### PurrNet dependency
 
 The wizard targets Unity 2022.3+ and Unity 6, with PurrNet 1.26.1 (stable release dated 2026-12-02) as its documentation reference. It requests the official moving stable Git branch, not the prerelease branch:
 
@@ -83,7 +102,7 @@ For a trusted owner-driven prototype, enable Owner Auth on the network transform
 
 ## Upgrading
 
-Replace the old package with the same package name. Existing per-scene plans and GUIDs are retained. The legacy Relay and Steam hosting choices migrate to Listen Server with the corresponding networking route; review those choices if you intend a dedicated server. New validation items may require confirmation. Copying a profile intentionally resets confirmations.
+For Git installations, select PurrNet Setup Wizard in Unity Package Manager and use **Update** if available. If Unity does not fetch the latest Git revision, remove the package and reinstall it using the same Git URL. For manual installations, replace the old package with the same package name. Existing per-scene plans and GUIDs are retained. The legacy Relay and Steam hosting choices migrate to Listen Server with the corresponding networking route; review those choices if you intend a dedicated server. New validation items may require confirmation. Copying a profile intentionally resets confirmations.
 
 
 ## Adding multiplayer to an existing game
