@@ -1,0 +1,13 @@
+{
+  "name": "com.unitycoder.purrnetsetupwizard",
+  "displayName": "PurrNet Setup Wizard",
+  "version": "0.3.0",
+  "unity": "2022.3",
+  "description": "Guided multiplayer project setup and validation for PurrNet.",
+  "keywords": [
+    "purrnet",
+    "multiplayer",
+    "wizard",
+    "editor"
+  ]
+}

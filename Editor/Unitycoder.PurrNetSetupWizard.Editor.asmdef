@@ -1,0 +1,6 @@
+{
+  "name": "Unitycoder.PurrNetSetupWizard.Editor",
+  "rootNamespace": "Unitycoder.PurrNetSetupWizard",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
